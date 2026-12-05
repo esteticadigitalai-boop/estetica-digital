@@ -305,7 +305,7 @@ section { position: relative; }
 .purpose-ghost { position: absolute; right: -40px; top: -40px; width: 260px; opacity: .07; pointer-events: none; }
 
 /* Contact */
-.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.contact-grid { display: grid; grid-template-columns: minmax(0, 36rem); gap: 1.5rem; }
 .contact-card {
   border: 1px solid var(--line); border-radius: 4px 22px 4px 4px; padding: 2rem; display: grid; gap: 1rem; align-content: start;
   background: var(--black);
@@ -620,12 +620,6 @@ section { position: relative; }
           <h3>Instagram</h3>
           <p>Conteúdos sobre tecnologia, inteligência artificial e educação digital. Envie sua mensagem diretamente pelo perfil.</p>
           <a class="btn btn-ghost" data-instagram href="#contato">Seguir no Instagram <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
-        </div>
-        <div class="contact-card reveal">
-          <div class="pillar-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-lock"/></svg></div>
-          <h3>Compras e acesso aos produtos</h3>
-          <p>Pagamentos, entrega e acesso aos materiais são gerenciados pela Hotmart. Para dúvidas sobre um pedido, utilize o suporte da Hotmart na página do produto adquirido.</p>
-          <a class="btn btn-ghost" href="#produtos">Ver produtos <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
     </div>
