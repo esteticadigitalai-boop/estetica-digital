@@ -334,7 +334,7 @@ section { position: relative; }
 .purpose-ghost { position: absolute; right: -40px; top: -40px; width: 260px; opacity: .07; pointer-events: none; }
 
 /* Contact */
-.contact-grid { display: grid; grid-template-columns: minmax(0, 36rem); gap: 1.5rem; }
+.contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
 .contact-card {
   border: 1px solid var(--line); border-radius: 4px 22px 4px 4px; padding: 2rem; display: grid; gap: 1rem; align-content: start;
   background: var(--black);
@@ -422,6 +422,7 @@ section { position: relative; }
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-yt" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></symbol>
     <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></symbol>
   </defs>
 </svg>
@@ -676,6 +677,12 @@ section { position: relative; }
           <p>Conteúdos sobre tecnologia, inteligência artificial e educação digital. Envie sua mensagem diretamente pelo perfil.</p>
           <a class="btn btn-ghost" data-instagram href="#contato">Seguir no Instagram <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
         </div>
+        <div class="contact-card reveal">
+          <div class="pillar-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-yt"/></svg></div>
+          <h3>YouTube</h3>
+          <p>Vídeos sobre tecnologia, inteligência artificial e educação digital no canal oficial da Estética Digital.</p>
+          <a class="btn btn-ghost" href="https://www.youtube.com/@esteticadigitalia" target="_blank" rel="noopener noreferrer">Inscrever-se no canal <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+        </div>
       </div>
     </div>
   </section>
@@ -703,6 +710,7 @@ section { position: relative; }
       <h4>Redes</h4>
       <ul>
         <li><a data-instagram href="#contato"><svg aria-hidden="true"><use href="#i-ig"/></svg>Instagram</a></li>
+        <li><a href="https://www.youtube.com/@esteticadigitalia" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-yt"/></svg>YouTube</a></li>
       </ul>
     </div>
   </div>
